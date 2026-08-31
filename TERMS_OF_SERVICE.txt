@@ -8,9 +8,10 @@ Terms. If you do not agree, do not use the Bot.
 1. What the Bot does
 
 The Bot provides Discord slash commands that help users search AdventureQuest
-Worlds item data by text, uploaded image, color, item tags, and shop data. The
-Bot returns item names, item links, generated result grids, and pagination
-controls inside Discord.
+Worlds item data by text, uploaded image, color, item tags, shop data, and
+optional uploaded inventory data. The Bot returns item names, item links,
+generated result grids, inventory-filtered results, and pagination controls
+inside Discord.
 
 The Bot is an unofficial, independent fan utility. The Bot operator is not part
 of Artix Entertainment, AdventureQuest Worlds, AQW Wiki, or Discord Inc. The Bot
@@ -33,6 +34,8 @@ You agree not to use the Bot to:
   hateful, sexually explicit, exploitative, or otherwise prohibited content.
 - Upload private, confidential, or sensitive images or information that you do
   not want processed by the Bot.
+- Upload another person's AQW inventory data or account information without
+  permission.
 - Abuse, overload, disrupt, reverse engineer, or attempt to bypass limits or
   security controls for the Bot, Discord, or any third-party service used by the
   Bot.
@@ -42,9 +45,10 @@ You agree not to use the Bot to:
 4. User content and command input
 
 When you use the Bot, you may provide text queries, tag filters, shop names,
-color values, pagination input, and image attachments. You keep any rights you
-have in content you provide. You give the Bot operator permission to process
-that content only as needed to operate, secure, debug, and improve the Bot.
+color values, pagination input, image attachments, AQW inventory files, account
+labels, and inventory display preferences. You keep any rights you have in
+content you provide. You give the Bot operator permission to process that
+content only as needed to operate, secure, debug, and improve the Bot.
 
 Do not submit content that you do not have the right to submit.
 
