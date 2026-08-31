@@ -1,5 +1,5 @@
 AQW Image Search Discord Bot Privacy Policy
-Effective date: June 20, 2026
+Effective date: July 31, 2026
 
 This Privacy Policy explains how the AQW Image Search Discord bot ("the Bot")
 collects and uses information when you use it in Discord.
@@ -11,8 +11,9 @@ of Artix Entertainment, AdventureQuest Worlds, AQW Wiki, or Discord Inc.
 
 The Bot collects the minimum information needed to receive slash commands,
 search AQW item data, return results, maintain pagination, debug issues, and
-understand basic search usage. The Bot does not sell Discord user data, does
-not use Discord data for advertising, and does not intentionally profile users.
+support optional inventory search. The Bot does not sell Discord user data,
+does not use Discord data for advertising, and does not intentionally profile
+users.
 
 2. Information the Bot may receive
 
@@ -21,6 +22,7 @@ requested command. Depending on the command, this may include:
 
 - Your Discord user ID.
 - Your Discord username.
+- Discord server ID and server name when you use the Bot in a server.
 - Slash command names and command options, such as text search queries, tag
   filters, count values, background choices, color values, shop names, and
   pagination input.
@@ -28,6 +30,13 @@ requested command. Depending on the command, this may include:
   use /search-by-image.
 - Uploaded image bytes when you use /search-by-image, so the Bot can create an
   image search.
+- A normalized lossless RGB copy of an uploaded search image, stripped of the
+  attachment's original metadata, for temporary search-quality analysis.
+- Uploaded AQW inventory files when you use inventory upload commands.
+- AQW account labels and inventory display preferences that you provide for
+  inventory search.
+- AQW inventory item data from uploaded files, such as item names, item types,
+  item counts, bank status, membership flags, and added dates.
 - Server-related interaction context needed by Discord to send command
   responses and files, such as upload limits.
 
@@ -42,6 +51,7 @@ include:
 - Timestamp.
 - Discord user ID.
 - Discord username.
+- Discord server ID and server name.
 - Search query or command description.
 - Uploaded image attachment URL for /search-by-image.
 - Search type.
@@ -55,8 +65,13 @@ and understand basic search usage.
 4. Uploaded images
 
 When you use /search-by-image, the Bot reads the Discord attachment and uses it
-to process the search. The Bot does not intentionally save uploaded image files
-as permanent Bot-owned files. It may log the Discord attachment URL.
+to process the search. The Bot may save a normalized lossless RGB copy without
+the original attachment metadata for up to 30 days so the operator can
+troubleshoot and improve image search. The stored record may include the save time, Discord user
+and server IDs, attachment ID and content type, search options, image dimensions,
+and a content hash. The archive is limited to 1 GiB and may delete older images
+sooner to preserve at least 1 GiB of free disk space. If there is insufficient
+space, the Bot skips saving the image and continues the search.
 
 Discord may continue to host the attachment according to Discord's own systems,
 server settings, and policies. If a third-party search provider is enabled,
@@ -74,25 +89,40 @@ The Bot may generate and upload result grid images to Discord. Those response
 messages and uploaded files are handled by Discord and may remain visible in the
 channel according to Discord and server settings.
 
-6. AQW item data
+6. Uploaded inventory data
+
+If you upload an AQW inventory file, the Bot stores inventory data associated
+with your Discord user ID so it can provide inventory-only search, browse, and
+account-management commands. This may include the account label you provide,
+your selected inventory display preference, and item data from the uploaded
+file.
+
+You can delete uploaded inventory accounts with the Bot's inventory deletion
+command. Deleting an uploaded inventory account removes it from the Bot's
+inventory-search storage, but Discord-controlled messages, attachments, or logs
+may remain according to Discord's policies and server settings.
+
+7. AQW item data
 
 The Bot uses AQW item names, item links, tags, item images, colors, and shop
 metadata to return search results. This data is about game items, not Discord
 users.
 
-7. How information is used
+8. How information is used
 
 The Bot uses collected information to:
 
 - Process slash commands.
 - Search item, image, color, tag, and shop data.
+- Store and use uploaded inventory data for inventory-only search and account
+  management.
 - Return Discord responses and result grids.
 - Restrict pagination controls to the original requester.
 - Debug errors and performance issues.
 - Review aggregate search behavior and improve Bot functionality.
 - Enforce safety, security, and abuse-prevention rules.
 
-8. Sharing
+9. Sharing
 
 The Bot operator may share information only as needed to:
 
@@ -105,46 +135,58 @@ The Bot operator may share information only as needed to:
 The Bot operator does not sell Discord user data and does not disclose Discord
 user data to advertising networks or data brokers.
 
-9. Retention
+10. Retention
 
-Temporary pagination data expires automatically or when the Bot restarts. Search
-history and operational logs are retained only as long as reasonably needed to
-operate, troubleshoot, improve, and protect the Bot, unless a longer retention
-period is required for security, abuse prevention, or legal reasons.
+Temporary pagination data expires automatically or when the Bot restarts.
+Normalized image-search uploads are retained for no more than 30 days and may be
+deleted sooner to enforce archive and free-disk limits. Search history and
+operational logs are retained only as long as reasonably needed to operate,
+troubleshoot, improve, and protect the Bot, unless a longer retention period is
+required for security, abuse prevention, or legal reasons.
+
+Uploaded inventory data is retained until you delete it with the Bot's
+inventory deletion command, the Bot operator deletes it, or the Bot no longer
+needs it to provide inventory features.
 
 Discord may retain command interactions, messages, attachments, and uploaded
 files according to Discord's own policies.
 
-10. Your choices
+11. Your choices
 
 You can avoid collection by not using the Bot. You can avoid uploaded-image
 processing by using text, color, browse, or shop commands instead of
-/search-by-image.
+/search-by-image. You can avoid inventory storage by not using inventory upload
+commands.
+
+You can delete uploaded inventory accounts with the Bot's inventory deletion
+command.
 
 You may request deletion of Bot-side logs associated with your Discord user ID
 by contacting the Bot operator. Include your Discord user ID and approximate
 dates or commands so the operator can locate the records. Some data may not be
 recoverable or removable from Discord-controlled systems by the Bot operator.
+The same request may include normalized image-search uploads associated with
+your Discord user ID.
 
-11. Security
+12. Security
 
 The Bot operator uses reasonable operational measures to protect Bot data, but
 no system can be guaranteed secure. Do not submit private, sensitive,
 confidential, financial, health, authentication, or legally protected
 information to the Bot.
 
-12. Children's privacy
+13. Children's privacy
 
 The Bot is intended only for users who are old enough to use Discord. It is not
 directed to children under 13 or to anyone below the minimum age required in
 their country.
 
-13. Changes to this Privacy Policy
+14. Changes to this Privacy Policy
 
 This Privacy Policy may be updated from time to time. Continued use of the Bot
 after an update means you accept the updated policy.
 
-14. Contact
+15. Contact
 
 For privacy questions, deletion requests, or reports, contact the Bot operator
 through the support Discord server or contact link provided by the Bot's /help
